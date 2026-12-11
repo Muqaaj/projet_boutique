@@ -1,3 +1,14 @@
 *{
     background-color: black;
+    color: white;
+    box-sizing: border-box;
+}
+.card {
+    height: 100px;
+    width: 60px;
+    background-color: burlywood;
+}
+.liste-jeux{
+    display: flex;
+    gap: 15px;
 }

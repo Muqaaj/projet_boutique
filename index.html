@@ -8,7 +8,97 @@
     <script type="module" src="./main.js"></script>
 </head>
 <body>
+    <main>
+            <h1>Ma boutique Gaming</h1>
+
+            <section class="containerForm">
+                <form action="" class="form">
+                    <div class="champ">
+
+                    </div>
+                </form>
+            </section>
+    </main>    
     
-    
+    <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma collection de jeux vidéo</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <script src="./js/Main.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1> Ma collection de jeux vidéo</h1>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Ajouter un jeu</h2>
+
+            <form id="form-jeu">
+                <div class="form-group">
+                    <label for="nom">Nom du jeu</label>
+                    <input type="text" id="nom" placeholder="Nom du jeu" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="duree">Durée de vie (heures)</label>
+                    <input type="number" id="duree" min="1" placeholder="50" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="prix">Prix (€)</label>
+                    <input type="number" id="prix" min="0" step="0.01" placeholder="29.99" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="categorie">Catégorie</label>
+                    <select id="categorie" required>
+                        <option value="" selected disabled>-- selectionner une categorie -- </option>
+                        <option value="RPG">RPG</option>
+                        <option value="Action">Action</option>
+                        <option value="Surive">Surive</option>
+                        <option value="Sport">Sport</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-ajouter">
+                    Ajouter un jeu
+                </button>
+            </form>
+        </section>
+
+        <section class="collection-section">
+            <div class="collection-header">
+                <h2>ici les jeux</h2>
+
+                <p>Nombre de jeux : <span id="compteur-jeux">0</span></p>
+
+                <button type="button" id="btnJeuxLongs">
+                    Mettre en évidence les jeux longs
+                </button>
+            </div>
+
+            <div id="liste-jeux">
+                <div class="card"></div>
+                <div class="card"></div>
+                <div class="card"></div>
+                <div class="card"></div>
+
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Gestionnaire de jeux vidéo - Examen JavaScript</p>
+    </footer>
+
+</body>
+</html>
 </body>
 </html>
