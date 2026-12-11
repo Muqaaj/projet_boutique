@@ -17,7 +17,5 @@ export class Boutique {
         return this.jeux.length;
     }
 }
-export const armoir = new Boutique();
 
-console.log(armoir);
 

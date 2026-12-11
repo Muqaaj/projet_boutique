@@ -1,13 +1,8 @@
-import { Jeu } from "../classes/jeu.js";
-import { armoir, } from "../classes/boutique.js";
-
-export const eldenring = new Jeu("Eldenring",40,"action");
-armoir.ajouterJeu(eldenring);
-export const gta = new Jeu("GTA 5",30,"survie");
-armoir.ajouterJeu(gta);
-export const fifa = new Jeu("FIFA 13",60,"sport");
-armoir.ajouterJeu(fifa);
-export const adibou = new Jeu("Adibou",10,"rpg");
-armoir.ajouterJeu(adibou);
+export const jeux = [
+    {nom:"GTA 5",prix:30,categorie:"survie"},
+    {nom:"fifa 15",prix:60,categorie:"sport"},
+    {nom:"adibou",prix:10,categorie:"rpg"},
+    {nom:"eldenring",prix:40,categorie:"action"},
+]
 
 

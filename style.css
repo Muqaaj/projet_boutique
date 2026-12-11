@@ -1,14 +1,31 @@
-/* *{
-    background-color: black;
+*{
+    
     color: white;
     box-sizing: border-box;
 }
-.card {
-    height: 100px;
-    width: 60px;
-    background-color: burlywood;
+main{
+    background-color: black;
 }
-.liste-jeux{
+.card {
+    display: flex;
+    flex-direction: column;
+    height: 200px;
+    width: 250px;
+    border-radius: 10px;
+    background-color: burlywood;
+    color: white;
+    /* h1{
+        color: rgb(244, 244, 244);
+    } */
+    button{
+        align-items: center;
+        padding:10px 40px ;
+        border-radius: 10px;
+        background-color: red;
+        /* color: rgb(251, 251, 251); */
+    }
+}
+#liste-jeux{
     display: flex;
     gap: 15px;
-} */
+}
