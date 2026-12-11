@@ -3,3 +3,4 @@ export class name {
         
     }
 }
+console.log("jeux");
