@@ -22,7 +22,7 @@ function afficherJeu() {
         listeJeu.innerHTML += `
  <div class="card">
     <h1>${jeux.nom}</h1>
-    <p>prix : ${verifierPrix(calculerReduction(jeux.prix))} €</p>
+    <p>prix : ${jeux.prix} ${calculerReduction(jeux.prix)} €</p>
     <p>catégorie : ${jeux.categorie}</p>
     <button class="btn-supprimer">supprimer ${index}</button>
  </div>
@@ -53,7 +53,7 @@ actualliserCompteur();
 
 const formulaire = document.querySelector("#form-jeu");
     formulaire.addEventListener("submit",event =>{
-        event.defaultPrevented();
+        event.preventDefault();
             const nom = document.querySelector("#nom").value;
             const prix = document.querySelector("#prix").value;
             const categorie = document.querySelector("#categorie").value;
@@ -67,7 +67,7 @@ armoir.ajouterJeu(nouveauJeu);
     
 afficherJeu();
 // ______________________ Partie 9
-const jeuCher = document.querySelector('#btnJeuChers');
+const jeuCher = document.querySelector('#btnJeuxChers');
 jeuCher.addEventListener('click',() =>{
 
             if (jeuCher.filter(jeu => verifierPrix(jeu.prix) === true)) {
