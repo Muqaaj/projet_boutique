@@ -9,8 +9,18 @@ jeux.forEach(jeu => {
 });
 console.log(armoir);
 function afficherJeu() {
-
-    
-}
+    const listeJeu = document.getElementById("liste-jeux");
+    listeJeu.innerHTML = "";
+    armoir.jeux.forEach((jeux,index) => {
+        listeJeu.innerHTML += `
+ <div class="card">
+    <h1>${jeux.nom}</h1>
+    <p>prix : ${calculerReduction(jeux.prix)} €</p>
+    <p>catégorie : ${jeux.categorie}</p>
+    <button class="btn-supprimer">supprimer ${index}</button>
+ </div>
+`;  
+    }  
+)}
 
 afficherJeu();
