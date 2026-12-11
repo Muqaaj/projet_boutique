@@ -20,7 +20,24 @@ function afficherJeu() {
     <button class="btn-supprimer">supprimer ${index}</button>
  </div>
 `;  
-    }  
-)}
+    })
+}
+const formulaire = document.querySelector("#form-jeu");
+    formulaire.addEventListener('submit', event =>{
+        event.defaultPrevented();
+            const nom = document.querySelector("#nom").value;
+            const prix = document.querySelector("#prix").value;
+            const categorie = document.querySelector("#categorie").value;
+const nouveauJeu = new Jeu(nom,Number(prix),categorie);
+armoir.ajouterJeu(nouveauJeu);
+        console.log(nom+"  "+categorie+" " + prix);
+        afficherJeu();
+    })
+    
+
+
+    console.log(formulaire);
+    
+
 
 afficherJeu();
