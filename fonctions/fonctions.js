@@ -1,4 +1,7 @@
-export function name(params) {
-    
+export function calculerReduction(prix) {
+    return prix>60 ? prix*0.90 : prix; 
 }
-console.log("functions");
+export function verifierPrix(prix){
+    return prix>70 ? "jeux cher" : "prix correct";
+}
+
