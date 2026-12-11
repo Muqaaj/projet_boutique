@@ -15,7 +15,7 @@ function afficherJeu() {
         listeJeu.innerHTML += `
  <div class="card">
     <h1>${jeux.nom}</h1>
-    <p>prix : ${calculerReduction(jeux.prix)} €</p>
+    <p>prix : ${verifierPrix(calculerReduction(jeux.prix))} €</p>
     <p>catégorie : ${jeux.categorie}</p>
     <button class="btn-supprimer">supprimer ${index}</button>
  </div>
