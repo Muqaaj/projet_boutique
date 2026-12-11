@@ -90,3 +90,22 @@ jeuCher.addEventListener('click',() =>{
     actualliserCompteur();  
     
 // p10 
+const btn = document.querySelector('#btnJeuxLongs');
+btn.addEventListener('click',() =>{
+      const toutesLesCartes = document.querySelectorAll(".carte-jeu");
+      armoir.jeux.forEach((jeu, index) => {
+      if (jeu.prix > 60) {
+      toutesLesCartes[index].classlist.add('jeux-long');
+    }
+  });
+});
+
+// bonus
+const recherche = document.getElementById('btn-recherche');
+recherche.addEventListener("submit",event =>{
+        event.preventDefault();
+        const text = document.querySelector('#recherche').value;
+        console.log(text);
+        
+
+})
