@@ -1,3 +1,5 @@
+import { Jeu } from "../classes/jeu.js";
+
 export class Boutique {
     constructor(){
         this.jeux = [];
@@ -15,4 +17,7 @@ export class Boutique {
         return this.jeux.length;
     }
 }
-console.log("boutique");
+export const armoir = new Boutique();
+
+console.log(armoir);
+

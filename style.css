@@ -1,4 +1,4 @@
-*{
+/* *{
     background-color: black;
     color: white;
     box-sizing: border-box;
@@ -11,4 +11,4 @@
 .liste-jeux{
     display: flex;
     gap: 15px;
-}
+} */
