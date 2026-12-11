@@ -1,5 +1,3 @@
-import { Jeu } from "../classes/jeu.js";
-
 export class Boutique {
     constructor(){
         this.jeux = [];

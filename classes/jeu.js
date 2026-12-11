@@ -8,4 +8,4 @@ export class Jeu {
         return this.nom + " - " + this.prix + " - " + this.categorie;
     }
 }
-console.log("jeu");
+

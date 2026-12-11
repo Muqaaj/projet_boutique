@@ -4,4 +4,3 @@ export function calculerReduction(prix) {
 export function verifierPrix(prix){
     return prix>70 ? "jeux cher " + prix : "prix correct " + prix ;
 }
-

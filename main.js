@@ -1,12 +1,19 @@
 import { Boutique } from "./classes/boutique.js";
 import { Jeu } from "./classes/jeu.js";
 import { jeux } from "./data/jeux.js";
-import { calculerReduction,verifierPrix } from "./fonctions/fonctions.js";
+import {calculerReduction,verifierPrix } from "./fonctions/fonctions.js";
 
 export const armoir = new Boutique();
+
 jeux.forEach(jeu => {
   armoir.ajouterJeu(jeu);
 });
+
+function actualliserCompteur() {
+    const compteur = document.querySelector("#compteur-jeux")
+compteur.textContent=armoir.nombreJeu();
+}
+
 console.log(armoir);
 function afficherJeu() {
     const listeJeu = document.getElementById("liste-jeux");
@@ -21,9 +28,25 @@ function afficherJeu() {
  </div>
 `;  
 
-const compteur = document.querySelector("#compteur-jeux")
-compteur.textContent=armoir.nombreJeu();
+actualliserCompteur();  
     })
+
+    const boutonSupprimer = document.querySelectorAll(".btn-supprimer");
+    boutonSupprimer.forEach((bouton,index) => {
+             bouton.addEventListener("click",() => {
+                console.log(index);
+                if (confirm("voulez-vous vraiment supprimer cet element ?")){
+                    console.log("test");
+                    
+                    armoir.supprimerJeu(index);
+                }else {
+                    console.log("suppresion annulée");
+                }
+
+            afficherJeu();
+
+        });
+    });
 }
 
 // 
@@ -39,12 +62,13 @@ const nouveauJeu = new Jeu(nom,Number(prix),categorie);
 armoir.ajouterJeu(nouveauJeu);
         console.log(nom+"  "+categorie+" " + prix);
         afficherJeu();
+        formulaire.reset();
     })
     
+afficherJeu();
 
-
-    console.log(formulaire);
+    console.log(afficherJeu());
     
 
 
-afficherJeu();
+
